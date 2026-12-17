@@ -1,0 +1,15 @@
+{
+  "name": "ORYA SCANNER PRO — Cyber Ice Edition",
+  "short_name": "ORYA SCANNER",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050a13",
+  "theme_color": "#071321",
+  "description": "Preliminary local URL security checks with privacy-first browser storage.",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
